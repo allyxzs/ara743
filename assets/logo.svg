@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect x="34" y="26" width="172" height="188" rx="10" fill="#7a2e22"/>
+  <rect x="46" y="38" width="148" height="164" rx="4" fill="#f7efdb"/>
+  <line x1="78" y1="38" x2="78" y2="202" stroke="#a52a21" stroke-width="3"/>
+  <g stroke="#c9b48a" stroke-width="2">
+    <line x1="46" y1="78" x2="194" y2="78"/><line x1="46" y1="108" x2="194" y2="108"/>
+    <line x1="46" y1="138" x2="194" y2="138"/><line x1="46" y1="168" x2="194" y2="168"/>
+  </g>
+  <text x="136" y="70" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#3b2a1a">743</text>
+  <g transform="rotate(-10 136 140)">
+    <rect x="66" y="118" width="140" height="44" fill="none" stroke="#a52a21" stroke-width="4"/>
+    <text x="136" y="148" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="bold" fill="#a52a21">REGISTRADO</text>
+  </g>
+  <circle cx="188" cy="196" r="26" fill="#c9971c" stroke="#8a6508" stroke-width="3"/>
+  <text x="188" y="204" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#4d3803">ARA</text>
+</svg>
